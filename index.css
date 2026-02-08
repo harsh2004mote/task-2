@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+.red {
+    color: red;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar li {
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url("images/bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.hero-content h3 {
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    padding: 10px 30px;
+    background: transparent;
+    border: 2px solid red;
+    color: red;
+    cursor: pointer;
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 100px;
+}
+
+.about-img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.about-text h4 {
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.about-text p {
+    line-height: 1.6;
+}
+
+.about-text button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: transparent;
+    border: 2px solid red;
+    color: red;
+    cursor: pointer;
+}
+
+/* SKILLS SECTION */
+.skills {
+    padding: 80px;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 40px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin-top: 40px;
+}
+
+.skills-box p {
+    margin: 10px 0;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 60px;
+    background: #111;
+}
